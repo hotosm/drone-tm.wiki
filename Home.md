@@ -18,9 +18,15 @@ SCREENSHOT
 - For added safety and learning, you can also download the GeoJSON flight plan if you wish to inspect the flight in QGIS or other GIS software
 SCREENSHOT
 ## Drone Preparation and Uploading Flight Plan
+
 This assumes your DJI Mini 4 Pro is already working; you've unboxed it, put a compatible SD card in it, gone through DJI's registration/account process, and flown the drone manually at least once (if you're not at this stage yet, or if you can't yet do a basic manual flight, _please stop now and get some help or training in basic drone operations_, the DroneTM is not a tool for beginners.
-### While flying the drone, enter Waypoint mode. Record at least one waypoint before landing.
-### Using a USB cable from your computer to the RC2 controller (or the Android phone connected to the RC-N2 controller) navigate to the directory ```/android/data/dji.go.v5/files/waypoints/```, where you'll see a folder with a complicated alphanumeric name. Inside this folder you'll find a KMZ file, with the same type of complicated alphanumeric name. Delete it, replace it with the flight plan from the DroneTM, and rename the flight plan from the DroneTM with the same name as the deleted file.
+
+### Create a waypoint file on the drone.
+- While flying the drone, enter Waypoint mode. 
+- Record at least one waypoint before landing.
+- Land the drone, and open the loading screen for the waypoint mode. Ensure that there is one (and ideally _only_ one) waypoint mission visible and loadable.
+### Upload the flight plan onto the drone using a USB cable from your computer
+Using a USB cable from your computer to the RC2 controller (or the Android phone connected to the RC-N2 controller) navigate to the directory ```/android/data/dji.go.v5/files/waypoints/```, where you'll see a folder with a complicated alphanumeric name. Inside this folder you'll find a KMZ file, with the same type of complicated alphanumeric name. Delete it, replace it with the flight plan from the DroneTM, and rename the flight plan from the DroneTM with the same name as the deleted file.
 ## Executing the Flight Plan
 ### Prep the drone
 - Move to as near to the center of the flight plan as you can.
