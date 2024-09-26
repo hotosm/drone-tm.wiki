@@ -5,38 +5,64 @@ The only drone currently supported by the DroneTM is the DJI Mini 4 Pro. Many ot
 
 ## Project and Flight Plan Creation
 ### Sign up to the DroneTM platform as a project creator. 
-SCREENSHOT
+
+`SCREENSHOTS`
 ### Navigate to the dashboard and create a new project.
-SCREENSHOT
+
+`SCREENSHOT`
 ### Draw a project Area of Interest (AOI) where you wish to fly
-SCREENSHOT
+
+`SCREENSHOT`
 ### Enter the parameters of the imagery you wish to collect, and submit the project.
-SCREENSHOT
+
+`SCREENSHOTS`
 ### Navigate to the task you wish to fly and download the KMZ flight plan onto your computer
-SCREENSHOT
+
+`SCREENSHOT`
 - The site [waypointmap.com](https://www.waypointmap.com/), which also provides flight plans for the DJI Mini 4 Pro, has created a Windows program that takes care of the file replacement. [You can download it here](https://www.waypointmap.com/)(BROKEN LINK, FIXME). 
 - For added safety and learning, you can also download the GeoJSON flight plan if you wish to inspect the flight in QGIS or other GIS software
-SCREENSHOT
+
+`SCREENSHOT`
 ## Drone Preparation and Uploading Flight Plan
 
 This assumes your DJI Mini 4 Pro is already working; you've unboxed it, put a compatible SD card in it, gone through DJI's registration/account process, and flown the drone manually at least once (if you're not at this stage yet, or if you can't yet do a basic manual flight, _please stop now and get some help or training in basic drone operations_, the DroneTM is not a tool for beginners.
 
 ### Create a waypoint file on the drone.
-- While flying the drone, enter Waypoint mode. 
+- While flying the drone, enter Waypoint mode.
+
+`PHOTO OF CONTROLLER SCREEN SHOWING THE BUTTON FOR WAYPOINT MODE `
 - Record at least one waypoint before landing.
+
+`PHOTO OF THE BUTTON TO PUSH TO ADD A WAYPOINT`
 - Land the drone, and open the loading screen for the waypoint mode. Ensure that there is one (and ideally _only_ one) waypoint mission visible and loadable.
+
+`PHOTO OF "LOAD WAYPOINTS" DIALOGUE ON CONTROLLER`
 ### Upload the flight plan onto the drone using a USB cable from your computer
 Using a USB cable from your computer to the RC2 controller (or the Android phone connected to the RC-N2 controller) navigate to the directory ```/android/data/dji.go.v5/files/waypoints/```, where you'll see a folder with a complicated alphanumeric name. Inside this folder you'll find a KMZ file, with the same type of complicated alphanumeric name. Delete it, replace it with the flight plan from the DroneTM, and rename the flight plan from the DroneTM with the same name as the deleted file.
+
+`SEVERAL SCREENSHOTS, IDEALLY AN ANIMATED GIF, OF THE PROCESS OF REPLACING THE WAYPOINT FILE ON THE CONTROLLER`
 ## Executing the Flight Plan
 ### Prep the drone
 - Move to as near to the center of the flight plan as you can.
 - Turn on the drone and controller as usual. Wait for the drone to get a GPS position.
+
+`PHOTO OF THE CONTROLLER SHOWING THAT THE GPS HAS A LOCK`
 - Set the photo mode to timed, 2s.
+
+`PHOTO OR GIF OF THE PROCESS OF SETTING THE PHOTOS TO 2S TIMED`
 - Enter waypoint mode. Hit the load button, and select the flight plan. It should load up on the controller screen, with waypoints visible around your location.
+
+`PHOTO OF THE CONTROLLER WITH WAYPOINT MISSION LOADED`
 - Hit "Next"
+
+`PHOTO OF CONTROLLER AFTER HITTING NEXT BUTTON`
 - If there aren't any warnings, push "Fly." The drone should take off and head toward the first waypoint.
+
+`PHOTO OF THE CONTROLLER AS THE DRONE TAKES OFF`
 #### For wayline flights
-- When the drone approaches the first waypoint of the flight plan, press the "take photo" button on the front right shoulder of the controller. The camera should visibly and audibly start snapping photos every 2 seconds.
+- When the drone approaches the first waypoint of the flight plan, press the "take photo" button on the front right shoulder of the controller. The camera should visibly start snapping photos every 2 seconds, and the controller should make a photo shutter sound every two seconds (at least a first, sometimes it slows down or stops as the connection between the drone and the controller gets weaker with distance and obstacles).
+
+`PHOTO OF THE CONTROLLER WITH AN ARROW INDICATING WHERE TO PUSH THE "TAKE PHOTO" BUTTON`
 #### For waypoint flights
 - Don't press the "take photo button
 ### Stay safe in flight
