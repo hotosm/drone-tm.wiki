@@ -19,7 +19,6 @@ The only drone currently supported by the DroneTM is the DJI Mini 4 Pro. Many ot
 ### Navigate to the task you wish to fly and download the KMZ flight plan onto your computer
 
 `SCREENSHOT`
-- The site [waypointmap.com](https://www.waypointmap.com/), which also provides flight plans for the DJI Mini 4 Pro, has created a Windows program that takes care of the file replacement. [You can download it here](https://www.waypointmap.com/)(BROKEN LINK, FIXME). 
 - For added safety and learning, you can also download the GeoJSON flight plan if you wish to inspect the flight in QGIS or other GIS software
 
 `SCREENSHOT`
@@ -34,13 +33,31 @@ This assumes your DJI Mini 4 Pro is already working; you've unboxed it, put a co
 - Record at least one waypoint before landing.
 
 `PHOTO OF THE BUTTON TO PUSH TO ADD A WAYPOINT`
-- Land the drone, and open the loading screen for the waypoint mode. Ensure that there is one (and ideally _only_ one) waypoint mission visible and loadable.
+- Land the drone, and open the loading screen for the waypoint mode. Ensure that there is at least one waypoint mission visible and loadable.
 
 `PHOTO OF "LOAD WAYPOINTS" DIALOGUE ON CONTROLLER`
 ### Upload the flight plan onto the drone using a USB cable from your computer
-Using a USB cable from your computer to the RC2 controller (or the Android phone connected to the RC-N2 controller) navigate to the directory ```/android/data/dji.go.v5/files/waypoints/```, where you'll see a folder with a complicated alphanumeric name. Inside this folder you'll find a KMZ file, with the same type of complicated alphanumeric name. Delete it, replace it with the flight plan from the DroneTM, and rename the flight plan from the DroneTM with the same name as the deleted file.
+Using a USB cable from your computer to the RC2 controller (or the Android phone connected to the RC-N2 controller). Make sure the controller is ON, and it should pop up as a USB device in the file manager of your computer.
+
+Navigate to the directory ```/android/data/dji.go.v5/files/waypoints/```, where you'll see a folder with a complicated alphanumeric name. 
+![image](https://github.com/user-attachments/assets/80ad51d3-0398-49f0-a5e5-7a948735c151)
+
+Inside this folder you'll find a KMZ file, with the same type of complicated alphanumeric name. _Delete the KMZ file_, and replace it with the flight plan from the DroneTM. Rename the flight plan from the DroneTM with the same name as the deleted file.
+
+I find it easiest to do this in the following order:
+1. Copy/paste the flight plan from the Drone Tasking Manager (`flight_plan.kmz`) into the folder, next to the KMZ file already present.
+2. Right-click on the original KMZ file, choose "Rename" and copy the name (the long alphanumeric string) using Control-C. 
+3. Delete the original KMZ file.
+4. Right click on the new file (which should still be named `flight_plan.kmz`) and choose "Rename." Paste the name you copied in step 2 using Control-V. 
+5. The flight plan should now have replaced the original waypoint KMZ file, sitting in the same place with the same filename; only the contents (in this case, the flight plan) are different.
+
+![image](https://github.com/user-attachments/assets/78f84155-f10c-49aa-ac8e-97e1ef55d5bb)
+
 
 `SEVERAL SCREENSHOTS, IDEALLY AN ANIMATED GIF, OF THE PROCESS OF REPLACING THE WAYPOINT FILE ON THE CONTROLLER`
+
+_Reminder: this process is a temporary workaround and will be replaced with an automated file replacement in the production version of DroneTM!_
+
 ## Executing the Flight Plan
 ### Prep the drone
 - Move to as near to the center of the flight plan as you can.
